@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Concert+One&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <title>LemoneHonye</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+   <script>
+       $(function() {
+                (function($) {
+        $(function () {
+          $('#nav-toggle').on('click', function() {
+            $('body').toggleClass('open');
+          });
+        });
+       })(jQuery);
+       
+       $('#gloval-nav a[href]').on('click', function(event) {
+        $('#nav-toggle').trigger('click');
+         });
+       });
+
+       $(document).ready(function(){ $('.vertical-center').slick({ autoplay: true, autoplaySpeed: 1500, dots: true, vertical: true, verticalSwiping: true, centerMode: true, 
+       }); 
+    });
+
+     document.addEventListener('scroll', () => {
+  const elements = document.querySelectorAll('.scanima');
+
+  elements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    const windowHeight = window.innerHeight;
+
+    if (rect.top < windowHeight - 100) {
+      el.classList.add('animate__animated', 'animate__fadeInDownBig');
+      el.style.opacity = 1;
+    }
+  });
+});
+
+document.addEventListener('scroll', () => {
+  const elements = document.querySelectorAll('.flow');
+
+  elements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    const windowHeight = window.innerHeight;
+
+    if (rect.top < windowHeight - 100) {
+      el.classList.add('animate__animated', 'animate__zoomIn');
+      el.style.opacity = 1;
+    }
+  });
+});
+
+   </script>
+
+</head>
+<body>
+
+    <header class="top" id="top">
+      <div class="headerbox">
+        <div id="nav-toggle">
+      <div>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+      
+    <!-- ハンバーガー -->
+    <div id="gloval-nav">
+      <nav>
+        <ul>
+            <li class="rogo"><img src="img/remonerogo.png" alt=""></li>
+           <li><a href="index.html#top">top</a></li>
+        <li><a href="index.html#about">about</a></li>
+        <li><a href="index.html#list">menu</a></li>
+        <li><a href="index.html#shop">shop</a></li>
+        <li><a href="index.html#news">news</a></li>
+        <li><a href="contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    </div>
+</header>
+
+<main>
+    
+
+        <section class="contact" id="contact">
+            <div class="sectionbox">
+                <h1>contact</h1>
+                <form action="result.html"> 
+                <p>氏名<br>
+                <input type="text" name="subject" placeholder="name">
+                </p>
+                <p>メールアドレス<br>
+                <input type="text" name="subject" placeholder="mail">
+                </p>
+                <p>電話番号<br>
+                <input type="text" name="subject" placeholder="TEL">
+                </p>
+                <p>お問い合わせ内容<br>
+                <textarea name="message"></textarea>
+                </p>
+                <div class="btn">
+                  <a href="thankyou.html">送　信</a>
+                </div>
+</form>
+
+                </div>
+        </section>
+
+        
+       <footer class="footer">
+        
+        <div class="footerbox1">
+        <h4><a href="index.html#top">トップ</a></h4>
+        <h4><a href="">会社情報</a></h4>
+        <h4><a href="">利用規約</a></h4>
+        <h4><a href="">プライバシーポリシー</a></h4>
+        <h4><a href="">よくあるご質問</a></h4>
+        <h4><a href="contact.html">お問い合わせ</a></h4>
+        </div>
+        <div class="footerbox2">
+        <ul>
+            <li><a href="https://www.instagram.com/" target="_blank"><img src="img/camera.png" alt=""></a></li>
+            <li><a href="https://x.com/?lang=ja" target="_blank"><img src="img/twitter.png" alt=""></a></li>
+            <li><a href="" target="_blank"><img src="img/linechat.png" alt=""></a></li>
+        </ul>
+        </div>
+        <small>&copy; LemoneHonye</small>
+    </footer>
+
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    </main>
+
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+</body>
+</html>

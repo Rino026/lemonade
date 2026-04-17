@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css"/>
+<link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css"/>
+
+    <link rel="stylesheet" type="text/css" href="style.css"/>
+
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Concert+One&family=Zen+Maru+Gothic:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+    <title>LemoneHonye</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+
+   <script>
+       $(function() {
+                (function($) {
+        $(function () {
+          $('#nav-toggle').on('click', function() {
+            $('body').toggleClass('open');
+          });
+        });
+       })(jQuery);
+       
+       $('#gloval-nav a[href]').on('click', function(event) {
+        $('#nav-toggle').trigger('click');
+         });
+       });
+
+       $(document).ready(function(){ $('.vertical-center').slick({ autoplay: true, autoplaySpeed: 1500, dots: true, vertical: true, verticalSwiping: true, centerMode: true, 
+       }); 
+    });
+
+     document.addEventListener('scroll', () => {
+  const elements = document.querySelectorAll('.scanima');
+
+  elements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    const windowHeight = window.innerHeight;
+
+    if (rect.top < windowHeight - 100) {
+      el.classList.add('animate__animated', 'animate__fadeInDownBig');
+      el.style.opacity = 1;
+    }
+  });
+});
+
+document.addEventListener('scroll', () => {
+  const elements = document.querySelectorAll('.flow');
+
+  elements.forEach(el => {
+    const rect = el.getBoundingClientRect();
+    const windowHeight = window.innerHeight;
+
+    if (rect.top < windowHeight - 100) {
+      el.classList.add('animate__animated', 'animate__zoomIn');
+      el.style.opacity = 1;
+    }
+  });
+});
+
+   </script>
+
+</head>
+<body>
+
+    <header class="top" id="top">
+      <div class="headerbox">
+        <div id="nav-toggle">
+      <div>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+      
+    <!-- ハンバーガー -->
+    <div id="gloval-nav">
+      <nav>
+        <ul>
+            <li class="rogo"><img src="img/remonerogo.png" alt=""></li>
+           <li><a href="index.html#top">top</a></li>
+        <li><a href="index.html#about">about</a></li>
+        <li><a href="index.html#list">menu</a></li>
+        <li><a href="index.html#shop">shop</a></li>
+        <li><a href="index.html#news">news</a></li>
+        <li><a href="contact.html">contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    </div>
+</header>
+
+<main>
+    
+
+        <section class="menu1" id="menu1">
+            <div class="sectionbox">
+                <h1>menu</h1>
+                <div id="Sea">
+                    <h2>Seasonal drink</h2>
+                </div>
+        
+                <div id="wrapper">
+                    <div class="gridrow">
+                        <div class="seadrink">
+                            <img src="img/Lemonskasi.png" alt="カシスレモネード">
+                            <h3>カシスレモネード</h3>
+                            <p>620円</p>
+                        </div>
+                        <div class="seadrink">
+                            <img src="img/Lemonskasiso.png" alt="カシスレモネードソーダ">
+                            <h3>カシスレモネードソーダ</h3>
+                            <p>650円</p>
+                        </div>
+                        <div class="seadrink">
+                            <img src="img/Lemonskasiho.png" alt="カシスハニーレモネード">
+                            <h3>カシスハニーレモネード</h3>
+                            <p>650円</p>
+                        </div>
+                    </div>
+                </div>
+            <section class="menu2" id="menu2">
+            <div class="sectionbox">
+                <div id="Ice">
+                    <h2 class="name">Iced drink</h2>
+                </div>
+                <div id="wrapper">
+                    <div class="gridrow">
+                        <div class="drink">
+                            <img src="img/Lemonsice.png" alt="アイスレモネード">
+                            <h3>アイスレモネード</h3>
+                            <p>480円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Lemonshoney.png" alt="ハニーレモネード">
+                            <h3>ハニー×ハニーレモネード</h3>
+                            <p>550円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/LemonsSoda.png" alt="レモネードソーダ">
+                            <h3>レモネードソーダ</h3>
+                            <p>580円</p>
+                        </div>
+                    </div>
+                    <div class="gridrow">
+                        <div class="drink">
+                            <img src="img/Lemonslime.png" alt="アイスレモネード">
+                            <h3>ライムレモネード</h3>
+                            <p>580円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Lemonspeach.png" alt="ピーチレモネード">
+                            <h3>ピーチレモネード</h3>
+                            <p>600円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Lemonsstraw.png" alt="ストロベリーレモネード">
+                            <h3>ストロベリーレモネード</h3>
+                            <p>620円</p>
+                        </div>
+                    </div>
+                </section>
+
+            <section class="menu3" id="menu3">
+            <div class="sectionbox">
+                <div id="Hot">
+                    <h2>Hot drink</h2>
+                </div>
+                <div id="wrapper">
+                    <div class="gridrow">
+                        <div class="drink">
+                            <img src="img/Lemonshot.png" alt="ホットレモネード">
+                            <h3>ホットレモネード</h3>
+                            <p>480円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/LemonsJin.png" alt="ジンジャーレモネード">
+                            <h3>ジンジャーレモネード</h3>
+                            <p>550円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Lemonskamo.png" alt="カモミールレモネード">
+                            <h3>カモミールレモネード</h3>
+                            <p>580円</p>
+                        </div>
+                    </div>
+                    <div class="gridrow">
+                        <div class="drink">
+                            <img src="img/Lemonsrose.png" alt="ローズマリーレモネード">
+                            <h3>ローズマリーレモネード</h3>
+                            <p>580円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Lemonsyuzu.png" alt="柚子レモネード">
+                            <h3>柚子レモネード</h3>
+                            <p>600円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Lemonsapp.png" alt="アップルレモネード">
+                            <h3>アップルレモネード</h3>
+                            <p>620円</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+                </section>
+                
+            <section class="menu4" id="menu4">
+            <div class="sectionbox">
+                <div id="Gift">
+                    <h2>Gift</h2>
+                </div>
+                <div id="wrapper">
+                    <div class="gridrow">
+                        <div class="drink">
+                            <img src="img/Lemonsmoto.png" alt="レモネードベース">
+                            <h3>レモネードベース</h3>
+                            <p>990円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/Honey.png" alt="レモネハニー">
+                            <h3>レモネハニー</h3>
+                            <p>800円</p>
+                        </div>
+                        <div class="drink">
+                            <img src="img/set.png" alt="レモネハニー">
+                            <h3>ギフトセット</h3>
+                            <p>1020円</p>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        
+       <footer class="footer">
+        
+        <div class="footerbox1">
+        <h4><a href="index.html#top">トップ</a></h4>
+        <h4><a href="">会社情報</a></h4>
+        <h4><a href="">利用規約</a></h4>
+        <h4><a href="">プライバシーポリシー</a></h4>
+        <h4><a href="">よくあるご質問</a></h4>
+        <h4><a href="contact.html">お問い合わせ</a></h4>
+        </div>
+        <div class="footerbox2">
+        <ul>
+            <li><a href="https://www.instagram.com/" target="_blank"><img src="img/camera.png" alt=""></a></li>
+            <li><a href="https://x.com/?lang=ja" target="_blank"><img src="img/twitter.png" alt=""></a></li>
+            <li><a href="" target="_blank"><img src="img/linechat.png" alt=""></a></li>
+        </ul>
+        </div>
+        <small>&copy; LemoneHonye</small>
+    </footer>
+
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+    </main>
+
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+
+</body>
+</html>
